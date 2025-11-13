@@ -1,0 +1,129 @@
+/* Eksternal*/
+/*--- dasar ---*/
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:hwb(305 83% 2%);
+    color: palevioletred;
+}
+/* ini heading CSS*/
+.head{
+ext-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(180deg,#ddd, hotpink);
+    border-bottom: 2px solid palevioletred;
+    margin-bottom: 30px;
+}
+/*ini biodata*/
+.biodata {
+    background-color: hotpink;
+    color: hwb(305 78% 0%);
+    margin: 15% ;
+    padding: 30px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.biodata p {
+    font-size: large;
+    text-align: justify;
+}
+.biodata h1 {
+    color:hotpink(305 78% 0%);
+    text-align: center;
+
+}
+.biodata h2 {
+    color:hotpink(305 78% 0%);
+    text-align: start;
+    font-size: large;
+    font-weight: bold;
+    border-bottom: 3px hwb(305 78% 0%);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/*nav bar*/
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background-color: hotpink;
+    padding: 10px;
+}
+nav li {
+    margin: 0 15px;
+}
+nav a {
+    color:hwb(305 78% 0%);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* para box*/
+.box1 {
+    flex: 2;
+    min-width: 250px;
+    color: hwb(305 78% 0%);
+    background: hotpink;
+    border: 2px solid pink;
+    padding: 20px; 
+    border-radius: 12px;
+    margin-bottom: 20px;      
+    transition: 0.3s;
+}
+.box2 {
+    flex: 1;
+    min-width: 250px;
+    color: hwb(305 78% 0%);
+    background:hotpink;
+    border: 2px solid pink; 
+    padding: 20px; 
+    border-radius: 12px;
+    margin-bottom: 20px;      
+    transition: 0.3s;
+}
+.box3 {
+    flex: 1;
+    min-width: 250px;
+    color: hwb(305 78% 0%);
+    background: hotpink;
+    border: 2px solid pink; 
+    padding: 20px; 
+    border-radius: 12px;
+    margin-bottom: 20px;      
+    transition: 0.3s;
+}
+.box4 {
+    flex: 1;
+    min-width: 250px;
+    color: hwb(305 78% 0%);
+    background: hotpink;
+    border: 2px solid pink; 
+    padding: 20px; 
+    border-radius: 12px;
+    margin-bottom: 20px;      
+    transition: 0.3s;
+}
+.box5 {
+    flex: 1;
+    min-width: 250px;
+    color: hwb(305 78% 0%);
+    background:hotpink;
+    border: 2px solid pink; 
+    padding: 20px; 
+    border-radius: 12px;
+    margin-bottom: 20px;      
+    transition: 0.3s;
+}
+
+/*footer*/
+.foot {
+    background: hotpink;
+    color: #ddd;
+    text-align: center;
+    font-size:medium ;
+    box-shadow: 0 -2px 8px rgba(1,2,0,7);
+    letter-spacing: 0,5px;
+
+}
